@@ -1,0 +1,73 @@
+{% extends 'core/base.html' %}
+
+{% block content %}
+<div class="grid grid-cols-3">
+    <div class="card">
+        <div class="card-header">
+            <span class="card-title">Today's Appointments</span>
+        </div>
+        <h2 style="font-size: 2rem; color: var(--primary-color);">8</h2>
+        <p style="color: var(--text-light); margin-top: 0.5rem;">+2 from yesterday</p>
+    </div>
+
+    <div class="card">
+        <div class="card-header">
+            <span class="card-title">New Patients</span>
+        </div>
+        <h2 style="font-size: 2rem; color: var(--success-color);">12</h2>
+        <p style="color: var(--text-light); margin-top: 0.5rem;">This week</p>
+    </div>
+
+    <div class="card">
+        <div class="card-header">
+            <span class="card-title">Revenue (Month)</span>
+        </div>
+        <h2 style="font-size: 2rem; color: var(--text-color);">$4,250</h2>
+        <p style="color: var(--text-light); margin-top: 0.5rem;">+15% vs last month</p>
+    </div>
+</div>
+
+<div class="card" style="margin-top: 2rem;">
+    <div class="card-header">
+        <span class="card-title">Upcoming Appointments</span>
+        <a href="#" class="btn btn-primary">View All</a>
+    </div>
+
+    <table style="width: 100%; border-collapse: collapse; text-align: left;">
+        <thead>
+            <tr style="border-bottom: 2px solid #e2e8f0;">
+                <th style="padding: 1rem 0; color: var(--text-light);">Patient</th>
+                <th style="padding: 1rem 0; color: var(--text-light);">Doctor</th>
+                <th style="padding: 1rem 0; color: var(--text-light);">Date & Time</th>
+                <th style="padding: 1rem 0; color: var(--text-light);">Status</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr style="border-bottom: 1px solid #f1f5f9;">
+                <td style="padding: 1rem 0;">John Doe</td>
+                <td style="padding: 1rem 0;">Dr. Smith</td>
+                <td style="padding: 1rem 0;">Today, 10:00 AM</td>
+                <td style="padding: 1rem 0;"><span
+                        style="background: #dbeafe; color: #1e40af; padding: 0.25rem 0.75rem; border-radius: 1rem; font-size: 0.875rem;">Scheduled</span>
+                </td>
+            </tr>
+            <tr style="border-bottom: 1px solid #f1f5f9;">
+                <td style="padding: 1rem 0;">Jane Smith</td>
+                <td style="padding: 1rem 0;">Dr. Smith</td>
+                <td style="padding: 1rem 0;">Today, 11:30 AM</td>
+                <td style="padding: 1rem 0;"><span
+                        style="background: #dbeafe; color: #1e40af; padding: 0.25rem 0.75rem; border-radius: 1rem; font-size: 0.875rem;">Scheduled</span>
+                </td>
+            </tr>
+            <tr style="border-bottom: 1px solid #f1f5f9;">
+                <td style="padding: 1rem 0;">Robert Brown</td>
+                <td style="padding: 1rem 0;">Dr. Smith</td>
+                <td style="padding: 1rem 0;">Tomorrow, 09:00 AM</td>
+                <td style="padding: 1rem 0;"><span
+                        style="background: #fee2e2; color: #991b1b; padding: 0.25rem 0.75rem; border-radius: 1rem; font-size: 0.875rem;">Urgent</span>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+{% endblock %}
